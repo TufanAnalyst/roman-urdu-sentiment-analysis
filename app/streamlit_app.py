@@ -53,8 +53,13 @@ st.markdown("""
 st.write("Try an example")
 col1, col2, col3 = st.columns(3)
 col1.button("😊 Drama", on_click=use_example, args=["yaar ye drama bohat acha tha"], width="stretch")
-col2.button("😠 Service", on_click=use_example, args=["service bilkul bekar thi"], width="stretch")
+col2.button("😠 Phone", on_click=use_example, args=["bilkul bakwas phone hai, paise zaya"], width="stretch")
 col3.button("😋 Khana", on_click=use_example, args=["khana bohat mazedar tha"], width="stretch")
+
+col4, col5, col6 = st.columns(3)
+col4.button("👏 Work", on_click=use_example, args=["kya kamal ka kaam kiya hai aap ne"], width="stretch")
+col5.button("👎 Dislike", on_click=use_example, args=["ye mujhe pasand nahi aaya"], width="stretch")
+col6.button("🎬 Movie", on_click=use_example, args=["movie bohat boring thi, time zaya hua"], width="stretch")
 
 text = st.text_area("Your text", key="text", height=120)
 
