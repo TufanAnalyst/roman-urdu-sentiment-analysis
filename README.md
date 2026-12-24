@@ -114,8 +114,6 @@ Example predictions from the published model (from the notebook):
 | kya kamal ka kaam kiya hai aap ne | positive | 0.99 |
 | ye mujhe pasand nahi aaya | negative | 0.96 |
 
-There is no hosted web demo yet. The model runs wherever it is loaded (Colab, your laptop, or any Python environment).
-
 ## Results
 
 All scores are macro F1. Validation scores were used to compare models. The test score is the final result.
@@ -129,7 +127,7 @@ All scores are macro F1. Validation scores were used to compare models. The test
 | XLM-RoBERTa | validation | 0.845 |
 | **XLM-RoBERTa (final)** | **test** | **0.825** |
 
-![Model comparison](results/model_comparison.PNG)
+![Model comparison](results/model_comparison.png)
 
 **Final test performance (XLM-R, 1,650 texts):** accuracy 0.825, macro F1 0.825. The model got 288 texts wrong (17.5%).
 
@@ -139,7 +137,7 @@ All scores are macro F1. Validation scores were used to compare models. The test
 | positive | 0.85 | 0.80 | 0.83 |
 
 ### Confusion Matrix (test set)
-![Confusion Matrix](results/confusion_matrix.PNG)
+![Confusion Matrix](results/confusion_matrix.png)
 
 ### Error Analysis
 
@@ -200,17 +198,6 @@ roman-urdu-sentiment-analysis/
     ├── model_comparison.PNG
     └── confusion_matrix.PNG
 ```
-
-## Future Work
-
-- Test the model on independently collected Roman Urdu comments (for example YouTube or Play Store) to measure real-world performance.
-- Add a neutral class.
-- Compare emojis kept vs removed.
-- Add an LLM zero-shot baseline.
-- Repeat training with several seeds to put error bars on the model comparison.
-- Add a hosted web demo.
-- If the new data contains censored or disguised words, add fuzzy matching to the normalization step and measure its effect.
-
 ## Author and Contact
 
 **Ahmad Munir**
