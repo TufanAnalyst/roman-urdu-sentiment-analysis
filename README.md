@@ -159,6 +159,17 @@ Errors cluster around negation, sarcasm and mixed sentiment, where the meaning d
 - The error analysis is based on a sample of 20 wrong predictions, not all 288.
 - The dataset mixes topics, and scores may differ by domain.
 
+## Demo App
+
+I built a Streamlit app to demo this project and deployed it on Streamlit Community Cloud. Type a Roman Urdu sentence and it shows whether it is positive or negative, with a confidence score.
+
+To run it on your own computer, from the project folder:
+
+```bash
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py
+```
+
 ## How to Run
 
 **Option 1: use the published model (no training).**
@@ -185,6 +196,11 @@ The first run downloads the model (about 1.1 GB) from the Hugging Face Hub.
 roman-urdu-sentiment-analysis/
 ├── README.md
 ├── requirements.txt
+├── .streamlit/
+│   └── config.toml          # app colors
+├── app/
+│   ├── streamlit_app.py     # demo app
+│   └── requirements.txt
 ├── notebooks/
 │   └── Roman_Urdu_Sentiment_Analysis.ipynb
 ├── src/
@@ -195,8 +211,10 @@ roman-urdu-sentiment-analysis/
 │   ├── Dataset 11000 Reviews.tsv
 │   └── README.md
 └── results/
-    ├── model_comparison.PNG
-    └── confusion_matrix.PNG
+    ├── model_comparison.png
+    ├── confusion_matrix.png
+    └── demo.gif
+    
 ```
 ## Author and Contact
 
