@@ -161,14 +161,11 @@ Errors cluster around negation, sarcasm and mixed sentiment, where the meaning d
 
 ## Demo App
 
-I built a Streamlit app to demo this project and deployed it on Streamlit Community Cloud. Type a Roman Urdu sentence and it shows whether it is positive or negative, with a confidence score.
+I built a Streamlit app to demo this project and deployed it on Streamlit Community Cloud. The model is hosted on Hugging Face, and the app loads it from there. Type a Roman Urdu sentence and it shows whether it is positive or negative, with a confidence score.
 
-To run it on your own computer, from the project folder:
+**Try it live:** [Open the app](https://roman-urdu-sentiment-zzz.streamlit.app/)
 
-```bash
-pip install -r app/requirements.txt
-streamlit run app/streamlit_app.py
-```
+![App demo](results/demo.gif)
 
 ## How to Run
 
@@ -182,6 +179,13 @@ python src/predict.py yaar ye drama bohat acha tha
 ```
 
 The first run downloads the model (about 1.1 GB) from the Hugging Face Hub.
+
+**To run the demo app on your computer**, from the project folder:
+
+```bash
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py
+```
 
 **Option 2: rerun the notebook in Google Colab.**
 
